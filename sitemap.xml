@@ -1,2 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><sitemap><loc>https://zmshub.github.io/zms/studios/sitemap.xml</loc><lastmod>2026-10-26</lastmod></sitemap><sitemap><loc>https://zmshub.github.io/zms/sitemap.xml</loc><lastmod>2026-12-10</lastmod></sitemap></sitemapindex>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap><loc>https://zmshub.github.io/pages.xml</loc></sitemap>
+  <sitemap><loc>https://zmshub.github.io/zms/sitemap.xml</loc></sitemap>
+</sitemapindex>

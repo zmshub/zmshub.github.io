@@ -2,5 +2,3 @@ User-agent: *
 Allow: /
 
 Sitemap: https://zmshub.github.io/sitemap.xml
-Sitemap: https://zmshub.github.io/zms/studios/sitemap.xml
-Sitemap: https://zmshub.github.io/zms/sitemap.xml
